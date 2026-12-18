@@ -102,16 +102,16 @@ section{padding:60px 0}
 .social a:hover{background:var(--brand)}
 .social svg{width:18px;height:18px}
 .navr{display:flex;gap:14px;align-items:center}
-.about{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+.about{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:48px;align-items:center}
 .about .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .about .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block}
-.about .pics img:last-child{margin-top:40px}
+.about .pics img{object-position:center top;height:auto}
 .about p{color:var(--muted);margin-bottom:14px;line-height:1.9}
 .about .facts{list-style:none;display:grid;gap:8px;margin-top:8px}
 .about .facts li{padding-right:22px;position:relative}
 .about .facts li:before{content:"✓";position:absolute;right:0;color:var(--brand);font-weight:700}
 .scope{font-size:13px;color:var(--muted);margin-top:-6px}
-@media(max-width:860px){.about{grid-template-columns:1fr}.navr .social{display:none}}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .pics{max-width:420px;margin:0 auto}.navr .social{display:none}}
 </style>
 </head>
 <body>
